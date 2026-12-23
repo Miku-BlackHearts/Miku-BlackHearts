@@ -94,8 +94,8 @@ Published on **RanobeLib** and other platforms:
 
 <div align="center">
 
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Lyhick)
-[![RanobeLib](https://img.shields.io/badge/RanobeLib-FF6B35?style=for-the-badge&logo=bookstack&logoColor=white)](https://ranobelib.me)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](t.me/Bhzsuchet)
+[![RanobeLib](https://img.shields.io/badge/RanobeLib-FF6B35?style=for-the-badge&logo=bookstack&logoColor=white)](https://ranobelib.me/ru/user/9089188)
 
 </div>
 
