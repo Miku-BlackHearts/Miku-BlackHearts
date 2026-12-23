@@ -51,8 +51,8 @@ Published on **RanobeLib** and other platforms:
 
 | Title | Status |
 |-------|--------|
-| ✨ *Radiance of the Scarlet Star* (Сияние алой звезды) | 📖 Published |
-| ❄️ *The Last Snow* (Последний снег) | 📖 Published |
+| ✨ *Radiance of the Scarlet Star* (Сияние алой звезды) | 📖 Published | https://ranobelib.me/ru/book/274593--siianie-aloi-zvezdy?section=info&ui=9089188
+| ❄️ *The Last Snow* (Последний снег) | 📖 Published | https://ranobelib.me/ru/book/274593--siianie-aloi-zvezdy?section=info&ui=9089188
 | 🌸 *More titles in progress...* | ✍️ Writing |
 
 ---
